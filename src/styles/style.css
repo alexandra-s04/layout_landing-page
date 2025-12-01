@@ -1,0 +1,38 @@
+/* stylelint-disable block-no-empty */
+/* stylelint-disable comment-empty-line-before */
+body {
+  margin: 0;
+}
+
+/* #region header */
+.header {
+  box-sizing: border-box;
+  padding: 24px 20px 288px;
+
+  background-image: url(../images/header-bg-mobile.png);
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+}
+/* #endregion */
+
+/* #region icon */
+.icon {
+  display: block;
+  height: 24px;
+  width: 24px;
+}
+
+.icon--phone {
+  background-image: url(/src/icons/Icon-Phone-call.png);
+}
+
+.icon--menu {
+  background-image: url(/src/icons/Icon-Burger-menu.png);
+}
+/* #endregion */
+
+/* #region footer */
+.footer {
+}
+/* #endregion */
